@@ -20,7 +20,7 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 
-const API_URL = "http://localhost:5000";
+const API_URL = "http://localhost:5000";//kkg
 
 const MerchantDashboard = () => {
   const {
