@@ -1,0 +1,13 @@
+{
+  "name": "auto-vehicle-os",
+  "private": true,
+  "scripts": {
+    "frontend": "npm run dev --prefix frontend",
+    "server": "npm start --prefix server",
+    "dev": "concurrently \"npm run frontend\" \"npm run server\"",
+    "install-all": "npm install --prefix frontend && npm install --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
